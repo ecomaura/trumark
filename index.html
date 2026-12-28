@@ -1,0 +1,217 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><title>Trumark Packaging Solutions LLP</title>
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@500;600;700&family=Roboto:wght@400;500;700&family=Barlow+Condensed:wght@600&family=Sora:wght@500&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#fff;--ink:#0f1e3d;--mut:#55627a;--g:#2e9e4f;--o:#f28c00;--n:#0f1e3d;--soft:#f3f7fb;--line:#e3e9f1;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media(prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#fff;--ink:#0f1e3d}}
+*{box-sizing:border-box;margin:0}html{scroll-padding-top:env(safe-area-inset-top,0px);scroll-behavior:smooth}
+body{background:#fff;color:var(--ink);font:400 16px/1.6 Inter,system-ui,sans-serif}
+h1,h2,h3{font-family:Sora,Inter,sans-serif;line-height:1.15}
+svg.i{width:1em;height:1em;stroke:currentColor;fill:none;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round;flex:none}
+a{color:inherit;text-decoration:none}.w{max-width:1160px;margin:auto;padding:0 20px}
+.top{background:var(--n);color:#cfd8ea;font-size:13px;padding:8px 0}.top .w{display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap}.top span{display:inline-flex;gap:6px;align-items:center;margin-right:16px}
+header{position:sticky;top:env(safe-area-inset-top,0px);z-index:20;background:rgba(255,255,255,.95);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+header .w{display:flex;align-items:center;justify-content:space-between;height:72px}header img{height:48px}
+nav{display:flex;gap:6px}nav a{padding:9px 16px;border-radius:99px;font-weight:600;font-size:15px;color:var(--mut)}nav a.on,nav a:hover{background:var(--n);color:#fff}
+.btn{display:inline-flex;gap:8px;align-items:center;padding:14px 26px;border-radius:12px;font-weight:600;background:linear-gradient(135deg,var(--o),#ff5e3a);color:#fff;box-shadow:0 10px 24px -8px rgba(242,140,0,.7);border:0;cursor:pointer;font:600 16px Inter}
+.btn.alt{background:#fff;color:var(--n);box-shadow:none;border:2px solid var(--n)}
+.ph{position:relative;display:grid;place-items:center;text-align:center;color:#fff;border-radius:20px;overflow:hidden;background:linear-gradient(135deg,#143a7a,#2e9e4f);font-size:13px;letter-spacing:.04em}
+.ph svg{font-size:34px;opacity:.85;display:block;margin:0 auto 6px}.ph:after{content:"";position:absolute;inset:0;background:linear-gradient(0deg,rgba(8,18,38,.72),rgba(8,18,38,.04) 65%);z-index:0}.ph img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block}.ph b{position:absolute;left:14px;right:14px;bottom:12px;text-align:left;text-shadow:0 2px 8px rgba(0,0,0,.75);z-index:1;font-weight:700;letter-spacing:.02em}
+.ph b{position:relative;z-index:1;font-weight:500}.ph.o{background:linear-gradient(135deg,#f28c00,#d6336c)}.ph.n{background:linear-gradient(135deg,#0f1e3d,#1f6feb)}.ph.t{background:linear-gradient(135deg,#0aa5a5,#2e9e4f)}
+.hero{background:radial-gradient(900px 400px at 85% 0,#e4f5ea,transparent),radial-gradient(700px 400px at 0 100%,#fff0d9,transparent),#fff;padding:70px 0 90px}
+.hero .w{display:grid;grid-template-columns:1.05fr 1fr;gap:50px;align-items:center}
+.tag{display:inline-flex;gap:8px;align-items:center;background:#fff;border:1px solid var(--line);padding:6px 14px;border-radius:99px;font-size:13px;font-weight:600;color:var(--g);margin-bottom:18px}
+.hero h1{font-size:clamp(34px,5vw,58px);font-weight:800}.hero h1 em{font-style:normal;background:linear-gradient(90deg,var(--g),var(--o));-webkit-background-clip:text;background-clip:text;color:transparent}
+.hero p{color:var(--mut);margin:20px 0 30px;font-size:18px;max-width:520px}.cta{display:flex;gap:14px;flex-wrap:wrap}
+.hv{position:relative;height:460px}.hv .ph{position:absolute}.a1{inset:0 60px 70px 0;height:auto}.a2{width:210px;height:170px;right:0;bottom:0;border:6px solid #fff}.a3{width:150px;height:130px;left:-10px;bottom:20px;border:6px solid #fff;z-index:2}
+.stats{background:var(--n);color:#fff;margin-top:-40px;position:relative;border-radius:22px;display:grid;grid-template-columns:repeat(4,1fr);padding:28px 10px;box-shadow:0 30px 50px -25px rgba(15,30,61,.6)}
+.stats div{text-align:center;padding:6px}.stats b{display:block;font:800 34px Sora;color:var(--o)}.stats span{font-size:14px;color:#b9c6df}
+section{padding:84px 0}.sh{text-align:center;max-width:640px;margin:0 auto 46px}.sh small{color:var(--o);font-weight:700;letter-spacing:.14em;text-transform:uppercase;font-size:12px}.sh h2{font-size:clamp(28px,3.6vw,40px);margin:10px 0}.sh p{color:var(--mut)}
+.cats{display:grid;grid-template-columns:repeat(4,1fr);gap:22px}
+.card{background:#fff;border:1px solid var(--line);border-radius:22px;overflow:hidden;transition:.3s;box-shadow:0 8px 24px -16px rgba(15,30,61,.3)}.card:hover{transform:translateY(-8px);box-shadow:0 24px 40px -20px rgba(15,30,61,.4)}
+.card .ph{border-radius:0;height:170px}.card div.b{padding:22px;position:relative}.ic{width:50px;height:50px;border-radius:14px;display:grid;place-items:center;color:#fff;font-size:24px;background:linear-gradient(135deg,var(--g),#0aa5a5);margin-top:-48px;margin-bottom:12px;position:relative;z-index:3;border:4px solid #fff;box-sizing:content-box}
+.card h3{font-size:19px;margin-bottom:6px}.card p{color:var(--mut);font-size:14.5px}
+.why{background:var(--soft)}.wg{display:grid;grid-template-columns:repeat(3,1fr);gap:24px}
+.wi{background:#fff;border-radius:22px;padding:32px;border-top:5px solid var(--o)}.wi:nth-child(2){border-color:var(--g)}.wi:nth-child(3){border-color:#1f6feb}
+.wi .ic{margin:0 0 16px;border:0;width:56px;height:56px}.wi h3{margin-bottom:8px}.wi p{color:var(--mut)}
+.split{display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:center}.split .ph{height:420px}
+.ticks{list-style:none;padding:0;margin:20px 0;display:grid;gap:12px}.ticks li{display:flex;gap:12px;align-items:center;font-weight:500}.ticks .i{color:#fff;background:var(--g);border-radius:50%;padding:4px;font-size:22px}
+.ind{background:var(--n);color:#fff}.ind .sh p{color:#b9c6df}.ig{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.ig>div{border-radius:22px;padding:0;overflow:hidden;background:#17294f;border:1px solid #2a3f6e}.ig .ph{height:150px;border-radius:0}.ig h3{padding:18px 22px 4px}.ig p{padding:0 22px 22px;color:#b9c6df;font-size:14.5px}
+.cta2{background:linear-gradient(120deg,var(--g),#0aa5a5 55%,#1f6feb);color:#fff;border-radius:28px;padding:54px;display:flex;justify-content:space-between;align-items:center;gap:24px;flex-wrap:wrap}.cta2 h2{font-size:32px}.cta2 .btn{background:#fff;color:var(--n);box-shadow:none}
+.feat{background:linear-gradient(180deg,#fff4e0,#fff)}.fg{display:grid;grid-template-columns:repeat(3,1fr);gap:24px}.fc{background:#fff;border-radius:24px;padding:14px;box-shadow:0 20px 40px -24px rgba(242,140,0,.6);border:1px solid #ffe2b3}.fc .ph{height:210px;border-radius:16px}.fc h3{margin:16px 8px 8px}.chips{display:flex;gap:8px;flex-wrap:wrap;margin:0 8px 12px}.chips span{background:#e7f6ec;color:#1b7a3a;font-size:12.5px;font-weight:600;padding:5px 12px;border-radius:99px}.chips span:nth-child(2){background:#e5eeff;color:#1f55b8}.fc a{display:flex;gap:8px;align-items:center;margin:0 8px 8px;font-weight:600;color:var(--o)}
+.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:22px;counter-reset:s}.st{text-align:center;padding:0 10px;position:relative}.st:before{counter-increment:s;content:counter(s);display:grid;place-items:center;width:72px;height:72px;margin:0 auto 18px;border-radius:50%;font:800 28px Sora;color:#fff;background:linear-gradient(135deg,var(--g),#0aa5a5);box-shadow:0 0 0 8px #e7f6ec}.st:nth-child(2):before{background:linear-gradient(135deg,var(--o),#ff5e3a);box-shadow:0 0 0 8px #fff0d9}.st:nth-child(3):before{background:linear-gradient(135deg,#1f6feb,#0f1e3d);box-shadow:0 0 0 8px #e5eeff}.st:nth-child(4):before{background:linear-gradient(135deg,#d6336c,#f28c00);box-shadow:0 0 0 8px #ffe3ec}.st p{color:var(--mut);font-size:14.5px;margin-top:6px}
+.gal{display:grid;grid-template-columns:repeat(4,1fr);grid-auto-rows:150px;gap:14px}.gal .ph{border-radius:18px}.gal .tl{grid-column:span 2;grid-row:span 2}.gal .wd{grid-column:span 2}
+.tm{background:#e7f6ec}.tg{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}.tq{background:#fff;border-radius:22px;padding:28px;position:relative}.tq .q{font:800 70px/0.6 Sora;color:var(--o);opacity:.5}.tq p{margin:10px 0 18px}.tq .au{display:flex;gap:12px;align-items:center}.av{width:46px;height:46px;border-radius:50%;background:linear-gradient(135deg,#1f6feb,#2e9e4f);display:grid;place-items:center;color:#fff}.stars{color:var(--o);display:flex;gap:2px;margin-bottom:6px}.stars svg{width:16px;height:16px;fill:currentColor}
+.br{display:flex;flex-wrap:wrap;justify-content:center;gap:16px;margin-top:10px}.br div{width:calc(25% - 12px)}.br img{max-width:100%;max-height:100%;object-fit:contain}.br div.dk{background:#0f1e3d!important}.br div{height:110px;box-sizing:border-box;padding:14px;border:2px dashed #c8d3e6;border-radius:16px;display:flex;align-items:center;justify-content:center;color:#8794ad;font-size:13px;font-weight:600;background:#fff}
+.faq{background:var(--soft)}.fq{max-width:820px;margin:auto;display:grid;gap:12px}.fq details{background:#fff;border-radius:16px;padding:18px 22px;border-left:5px solid var(--g)}.fq details:nth-child(even){border-color:var(--o)}.fq summary{font-weight:600;cursor:pointer}.fq p{color:var(--mut);margin-top:10px}
+@media(max-width:900px){.fg,.tg{grid-template-columns:1fr}.steps{grid-template-columns:1fr 1fr}.br div{width:calc(50% - 8px)}.gal{grid-template-columns:1fr 1fr}.gal .tl{grid-column:span 2}}
+.pgh{padding:70px 0;background:linear-gradient(120deg,var(--n),#1b3a78);color:#fff;position:relative;overflow:hidden}.pgh h1{font-size:clamp(32px,5vw,50px);position:relative;z-index:1}.pgh p{color:#cfd8ea;position:relative;z-index:1}
+.pl{display:grid;grid-template-columns:repeat(3,1fr);gap:24px}.pl .ph{height:200px}
+.vals{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;margin-top:40px}
+.vals>div{padding:28px;border-radius:20px;background:var(--soft)}.vals>div:nth-child(2){background:#fff4e0}.vals>div:nth-child(3){background:#e7f6ec}.vals .i{font-size:30px;color:var(--o);margin-bottom:10px}
+.cg{display:grid;grid-template-columns:.9fr 1.1fr;gap:34px}.ci{display:grid;gap:16px;align-content:start}
+.cr{display:flex;gap:16px;align-items:center;padding:20px;border-radius:18px;border:1px solid var(--line);background:#fff}.cr .ic{margin:0;border:0;width:48px;height:48px;box-sizing:border-box}.cr small{color:var(--mut);display:block}
+form{background:var(--soft);padding:32px;border-radius:24px;display:grid;gap:14px}input,textarea,select{width:100%;padding:14px;border-radius:12px;border:1px solid var(--line);font:inherit;background:#fff;color:var(--ink)}
+.map{height:260px;margin-top:30px}
+footer{background:#0a1530;color:#aab8d6;padding:56px 0 26px;margin-top:40px}footer .w{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:40px}footer h4{color:#fff;margin-bottom:12px;font-family:Sora}footer a{display:block;padding:3px 0}footer img{height:48px;background:#fff;padding:6px 10px;border-radius:10px;margin-bottom:14px}.cp{text-align:center;font-size:13px;margin-top:34px;padding-top:20px;border-top:1px solid #1d2c52}
+.wa{position:fixed;right:18px;bottom:calc(18px + env(safe-area-inset-bottom,0px));width:60px;height:60px;border-radius:50%;background:#25D366;display:grid;place-items:center;z-index:30;box-shadow:0 10px 26px rgba(37,211,102,.6)}.wa svg{width:34px;height:34px;fill:#fff}
+.pg{display:none}.pg.on{display:block;animation:f .5s}@keyframes f{from{opacity:0;transform:translateY(12px)}}
+.mb{display:none;background:0;border:0;font-size:30px;color:var(--n)}
+@media(max-width:900px){.hero .w,.split,.cg{grid-template-columns:1fr}.cats,.stats{grid-template-columns:1fr 1fr}.wg,.ig,.pl,.vals,footer .w{grid-template-columns:1fr}.hv{height:340px}.mb{display:block}nav{display:none;position:absolute;top:72px;left:0;right:0;background:#fff;flex-direction:column;padding:12px 20px;border-bottom:1px solid var(--line)}nav.open{display:flex}.cta2{padding:32px}.top .w>div:last-child{display:none}}
+/* industrial: 2-colour theme (navy + safety orange) */
+:root{--g:#f28c00;--o:#f28c00;--n:#111c2e;--soft:#f1f3f6;--line:#d5dbe4;--hz:repeating-linear-gradient(-45deg,#f28c00 0 12px,#111c2e 12px 24px)}
+h1,h2,h3{font-family:'Barlow Condensed',Sora,sans-serif;text-transform:uppercase;letter-spacing:.015em;font-weight:600}
+h1{letter-spacing:0}.hero h1{font-size:clamp(42px,6vw,76px);line-height:1}.sh h2{font-size:clamp(34px,4.4vw,52px)}.card h3,.wi h3,.fc h3,.st h3,.tq h3{font-size:24px}
+.card,.fc,.wi,.ig>div,.tq,.cr,form,.vals>div,.ph,.cta2,.stats,.fq details,.br div,.btn,nav a,.tag,.chips span,.av,.ic,.st:before,.gal .ph,.ph.a1,input,textarea,select{border-radius:0!important}
+.card,.fc,.wi,.tq,.cta2,.ig>div,.vals>div,form{clip-path:polygon(0 0,calc(100% - 22px) 0,100% 22px,100% 100%,0 100%)}
+.top{background:var(--n);border-bottom:6px solid;border-image:var(--hz) 6}
+header{border-bottom:3px solid var(--o)}nav a{text-transform:uppercase;letter-spacing:.06em;font-size:14px;font-weight:700}nav a.on,nav a:hover{background:var(--o);color:var(--n)}
+.btn{background:var(--o);color:var(--n);box-shadow:none;border-bottom:4px solid #b86a00;text-transform:uppercase;letter-spacing:.06em;font-weight:700}.btn.alt{background:transparent;border:2px solid var(--n);border-bottom-width:4px}
+.cta2 .btn{background:var(--o);color:var(--n)}
+.hero{background:linear-gradient(rgba(17,28,46,.05) 1px,transparent 1px) 0 0/44px 44px,linear-gradient(90deg,rgba(17,28,46,.05) 1px,transparent 1px) 0 0/44px 44px,#fff}
+.hero h1 em{background:none;color:var(--o)}.tag{color:var(--n);border:0;border-left:5px solid var(--o);text-transform:uppercase;letter-spacing:.08em;font-size:12px}
+.ph,.ph.t{background:#1c2a44!important}.ph.o{background:var(--o)!important;color:var(--n)}.ph.n{background:var(--n)!important}
+.stats{background:var(--n);border-top:6px solid;border-image:var(--hz) 6;box-shadow:none}.stats b{font-family:'Barlow Condensed';font-size:46px;font-weight:700}.hero h1,.pgh h1{font-weight:600}
+.sh small{display:inline-block;background:var(--n);color:var(--o);padding:5px 14px;letter-spacing:.16em}
+.ic,.ic[style]{background:var(--n)!important;color:var(--o)}.cr .ic[style*="25D366"]{background:#25D366!important}
+.card{box-shadow:none;border:2px solid var(--n)}.card .ph{border-bottom:5px solid var(--o)}.card:hover{transform:translateY(-6px);box-shadow:8px 8px 0 var(--o)}
+.why,.feat,.faq{background:var(--soft)}.wi{border-top:6px solid var(--o)!important;border-color:var(--o)}.wi:nth-child(n){border-color:var(--o)}
+.ticks .i{background:var(--o);color:var(--n)}
+.ig>div{background:#1b2a45;border:0;border-bottom:5px solid var(--o)}
+.fc{border:2px solid var(--n);box-shadow:none;background:#fff}.chips span,.chips span:nth-child(2){background:var(--n);color:#fff}
+.st:before,.st:nth-child(n):before{background:var(--n)!important;color:var(--o);box-shadow:0 0 0 6px #e4e8ee;clip-path:polygon(18px 0,100% 0,100% calc(100% - 18px),calc(100% - 18px) 100%,0 100%,0 18px)}
+.tm{background:var(--n)}.tm .sh h2{color:#fff}.tm .sh p{color:#b9c6df}.tm .sh small{background:var(--o);color:var(--n)}.tq{border-bottom:6px solid var(--o)}.av{background:var(--n)}
+.br div{border:2px solid var(--n);color:var(--n)}
+.fq details,.fq details:nth-child(even){border-left:6px solid var(--o);border-color:var(--o)}
+.cta2{background:var(--n);border-left:14px solid var(--o)}
+.pgh{background:var(--n)}
+.vals>div,.vals>div:nth-child(n){background:var(--soft);border-left:6px solid var(--o)}.vals .i{color:var(--o)}
+form{border-top:6px solid var(--o)}.cr{border:2px solid var(--n)}
+footer{background:#0b1220;border-top:6px solid;border-image:var(--hz) 6}
+
+/* fonts: Inter headings, Roboto body */
+body,input,textarea,select,.btn,p,li,summary,small{font-family:Roboto,system-ui,sans-serif}
+h1,h2,h3,h4,.stats b,.st:before,.tq .q,footer h4,.sh small,nav a,.btn{font-family:Inter,system-ui,sans-serif}
+h1,h2,h3{letter-spacing:.005em;font-weight:600}.hero h1{font-size:clamp(34px,5vw,60px);line-height:1.08}.pgh h1{font-size:clamp(30px,4.4vw,46px)}.sh h2{font-size:clamp(26px,3.4vw,40px)}.cta2 h2{font-size:28px}.card h3,.wi h3,.fc h3,.st h3,.tq h3{font-size:19px}.stats b{font-size:38px;font-weight:700}.st:before{font-size:26px;font-weight:700}
+/* ---- Product catalogue pages ---- */
+.ph.pp{background:linear-gradient(160deg,#fff,#e9eff8)!important;color:var(--n)}
+.ph.pp:after{display:none}
+.ph.pp img{object-fit:contain;padding:16px}
+.ph.pp.w0{background:#fff!important}
+.ph.pp b{position:absolute!important;left:12px;right:12px;bottom:8px;top:auto;text-align:left;color:var(--n);text-shadow:none;font-size:13px;z-index:1}
+.ph.pp svg{color:var(--n);opacity:.35;font-size:64px}
+a.card{display:block}
+.card.pc .ph{height:270px;border-radius:0}
+.card.cc .ph{height:210px}
+.dv{display:inline-block;font-size:11.5px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:#fff;background:var(--n);padding:3px 10px;margin:0 6px 10px 0}
+.dv.e{background:var(--o)}
+.more{display:inline-flex;gap:6px;align-items:center;font-weight:600;color:var(--o);margin-top:10px}
+.bc{font-size:14px;color:#cfd8ea;margin-bottom:12px;position:relative;z-index:1}.bc a{text-decoration:underline}
+.flt{display:flex;gap:10px;flex-wrap:wrap;margin-bottom:30px}
+.flt a{padding:9px 18px;border:2px solid var(--n);font-weight:600;font-size:14.5px}
+.flt a.on,.flt a:hover{background:var(--n);color:#fff}
+.lead{max-width:820px;color:var(--mut);margin-bottom:26px}
+.forms{display:flex;gap:8px;flex-wrap:wrap;margin:8px 0 34px}
+.forms span{background:var(--soft);border:1px solid var(--line);padding:6px 14px;font-size:14px;font-weight:600;color:var(--n)}
+.dt{display:grid;grid-template-columns:.9fr 1.1fr;gap:48px;align-items:start}
+.dt>.ph{height:540px}
+.dt h2{font-size:26px;margin-bottom:10px}
+.dt p{color:var(--mut);margin-bottom:14px}
+.dt ul.bl{margin:0 0 16px 20px;color:var(--mut)}
+.dt ul.bl li{margin-bottom:6px}
+.cta{margin-top:22px}
+.sec{font-size:22px;margin:44px 0 16px;color:var(--n)}
+.tw{overflow-x:auto;margin:10px 0 10px}
+.sp{width:100%;border-collapse:collapse;font-size:15px}
+.sp th,.sp td{padding:11px 14px;border:1px solid var(--line);text-align:left}
+.sp.kv th{background:var(--soft);width:36%;color:var(--n)}
+.sp.tb thead th{background:var(--n);color:#fff}
+.sp.tb tbody tr:nth-child(even){background:var(--soft)}
+.fl{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:14px}
+.fl div{border-left:4px solid var(--o);background:var(--soft);padding:14px 16px;font-weight:600;color:var(--n)}
+.fl small{display:block;font-weight:400;color:var(--mut);margin-top:2px}
+.ap{display:flex;gap:10px;flex-wrap:wrap}
+.ap span{background:#e7f6ec;color:#1b7a3a;font-weight:600;font-size:14px;padding:7px 14px}
+.gl{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:18px}
+.gl figure{margin:0;border:1px solid var(--line);background:#fff}
+.gl img{width:100%;height:210px;object-fit:cover;display:block}.gl.fit{grid-template-columns:repeat(auto-fit,minmax(300px,1fr))}.gl.fit img{height:340px;object-fit:contain;background:#fff}
+.gl.one{grid-template-columns:1fr}.gl.one img{height:auto;max-height:none}
+.gl figcaption{padding:10px 14px;font-weight:600;font-size:14.5px;color:var(--n)}
+.tip{background:#fff4e0;border-left:5px solid var(--o);padding:18px 22px;margin:24px 0}
+.tip b{color:var(--n)}
+.imc .ph{height:210px}
+.imc .rpm{display:inline-block;margin-top:8px;font-size:13px;font-weight:700;color:var(--o)}
+.soon{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:22px}
+footer .w{grid-template-columns:1.4fr 1fr 1fr 1fr}
+@media(max-width:900px){.dt{grid-template-columns:1fr;gap:26px}.dt>.ph{height:380px}footer .w{grid-template-columns:1fr}}
+/* header dropdown menu */
+.dd{position:relative}.dd>a{display:block}.sub{display:none;position:absolute;top:100%;left:0;min-width:230px;background:#fff;border:2px solid var(--n);z-index:25}
+.sub a{display:block;white-space:nowrap}.dd:hover .sub,.dd:focus-within .sub{display:block}
+nav a{white-space:nowrap}
+@media(min-width:901px) and (max-width:1100px){header img{height:34px}nav{gap:0}nav a{padding:8px 7px;font-size:12px;letter-spacing:0}}
+@media(max-width:900px){nav{max-height:calc(100vh - 110px);overflow-y:auto}.sub{display:block;position:static;border:0;padding-left:18px;background:transparent}}
+.cr .ic{flex:none}
+.logo{font:700 30px/1 "Barlow Condensed",sans-serif;letter-spacing:.04em;color:#2d2f7f;text-transform:uppercase}.logo i{font-style:normal;color:#f28c00}footer .logo{color:#fff}.br div{height:100px;display:grid;place-items:center;font-weight:600}
+@media(max-width:900px){.hero .w>*,.wg>*,.stats>*,.gal>*{min-width:0}.hero h1{font-size:38px;overflow-wrap:anywhere}main{overflow-x:clip}}
+</style></head><body>
+<svg width="0" height="0" style="position:absolute"><defs>
+<symbol id="wind" viewBox="0 0 24 24"><path d="M3 8h11a3 3 0 1 0-3-3M3 12h16a3 3 0 1 1-3 3M3 16h7a3 3 0 1 1-3 3"/></symbol>
+<symbol id="cog" viewBox="0 0 24 24"><circle cx="12" cy="12" r="3"/><path d="M12 2v3M12 19v3M2 12h3M19 12h3M4.9 4.9l2.1 2.1M17 17l2.1 2.1M4.9 19.1L7 17M17 7l2.1-2.1"/></symbol>
+<symbol id="wr" viewBox="0 0 24 24"><path d="M14.7 6.3a4 4 0 0 0-5 5L3 18l3 3 6.7-6.7a4 4 0 0 0 5-5l-2.4 2.4-2.6-.6-.6-2.6z"/></symbol>
+<symbol id="lay" viewBox="0 0 24 24"><path d="M12 2l10 5-10 5L2 7zM2 12l10 5 10-5M2 17l10 5 10-5"/></symbol>
+<symbol id="img" viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="3"/><circle cx="9" cy="9" r="2"/><path d="M21 16l-5-5L5 21"/></symbol>
+<symbol id="ok" viewBox="0 0 24 24"><path d="M5 12l5 5L20 7"/></symbol>
+<symbol id="sh" viewBox="0 0 24 24"><path d="M12 2l8 3v6c0 5-3.5 9-8 11-4.5-2-8-6-8-11V5z"/><path d="M9 12l2 2 4-4"/></symbol>
+<symbol id="us" viewBox="0 0 24 24"><circle cx="9" cy="8" r="3.5"/><path d="M2 21c0-4 3-6 7-6s7 2 7 6M17 4a3.5 3.5 0 0 1 0 7M22 21c0-3-1.5-5-4-5.7"/></symbol>
+<symbol id="aw" viewBox="0 0 24 24"><circle cx="12" cy="9" r="6"/><path d="M8.5 14L7 22l5-3 5 3-1.5-8"/></symbol>
+<symbol id="ph" viewBox="0 0 24 24"><path d="M5 3h4l2 5-2.5 1.5a11 11 0 0 0 6 6L16 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 5a2 2 0 0 1 2-2z"/></symbol>
+<symbol id="ml" viewBox="0 0 24 24"><rect x="2" y="4" width="20" height="16" rx="3"/><path d="M2 7l10 7 10-7"/></symbol>
+<symbol id="pin" viewBox="0 0 24 24"><path d="M12 22s7-6.5 7-12a7 7 0 0 0-14 0c0 5.5 7 12 7 12z"/><circle cx="12" cy="10" r="2.5"/></symbol>
+<symbol id="ar" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></symbol>
+<symbol id="gl" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="M2 12h20M12 2a15 15 0 0 1 0 20M12 2a15 15 0 0 0 0 20"/></symbol>
+<symbol id="fac" viewBox="0 0 24 24"><path d="M2 21V9l6 4V9l6 4V4h4v17zM2 21h20"/></symbol>
+<symbol id="bk" viewBox="0 0 24 24"><path d="M4 4h10a4 4 0 0 1 4 4v12H8a4 4 0 0 1-4-4zM8 8h6"/></symbol>
+<symbol id="wa" viewBox="0 0 24 24"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/></symbol>
+</defs></svg>
+<div class="top"><div class="w"><div><span><svg class="i"><use href="#ph"/></svg>+91 79772 32678</span><span><svg class="i"><use href="#gl"/></svg>www.trumarkindia.com</span></div><div>Packaging, filling, coding and pharma machinery</div></div></div><header><div class="w"><a href="#home" aria-label="Trumark home"><span class="logo">Tru<i>mark</i></span></a><nav id="nv"><a href="#home">Home</a><a href="#products">Products</a><a href="#coding">Coding</a><a href="#mixing">Mixing</a><a href="#filling">Filling</a><a href="#filtration">Filtration</a><a href="#about">About Us</a><a href="#contact">Contact</a></nav><button class="mb" onclick="nv.classList.toggle('open')" aria-label="Menu">&#9776;</button></div></header>
+<main>
+<div class="pg" id="home"><div class="hero"><div class="w"><div><span class="tag"><svg class="i"><use href="#sh"/></svg>Mumbai · Since 1985</span>
+<h1>Machines that <em>fill, seal and code</em> your products</h1><p>Batch coding, blending, homogenizing, filling, sealing and labelling equipment for pharma, food, chemical and cosmetic makers.</p>
+<div class="cta"><a class="btn" href="#products">Explore Products <svg class="i"><use href="#ar"/></svg></a><a class="btn alt" href="#contact">Get a Quote</a></div></div>
+<div class="hv"><div class="ph pp a1"><b><svg class="i"><use href="#img"/></svg>Main machine photo</b></div><div class="ph pp a2"><b><svg class="i"><use href="#img"/></svg>Photo</b></div><div class="ph pp a3"><b><svg class="i"><use href="#img"/></svg>Photo</b></div></div></div></div>
+<div class="w"><div class="stats"><div><b>1985</b><span>Established</span></div><div><b>4</b><span>Machine Ranges</span></div><div><b>Mumbai</b><span>Based in</span></div><div><b>GST</b><span>Registered</span></div></div></div>
+<section><div class="w"><div class="sh"><small>Our Range</small><h2>Machines for every packing step</h2><p>Choose a range to see the models.</p></div><div class="cats" id="cats"></div><p class="center" style="font-size:12px;color:var(--mut);margin-top:14px">Images are placeholders. Actual design and configuration may vary with your requirement.</p></div></section>
+<section class="why"><div class="w"><div class="sh"><small>Why Trumark</small><h2>Why choose Trumark?</h2></div><div class="wg"><div class="wi"><div class="ic"><svg class="i"><use href="#cog"/></svg></div><h3>Wide Machine Range</h3><p>Coding, mixing, filling, sealing, filtration and labelling from one supplier.</p></div><div class="wi"><div class="ic"><svg class="i"><use href="#us"/></svg></div><h3>Guidance on Selection</h3><p>Share your product and output, and we suggest a suitable model.</p></div><div class="wi"><div class="ic"><svg class="i"><use href="#aw"/></svg></div><h3>Built to Requirement</h3><p>Customized machines can be made for your application.</p></div></div></div></section>
+<section><div class="w split"><div class="ph pp"><b><svg class="i"><use href="#img"/></svg>Workshop photo</b></div><div><div class="sh" style="text-align:left;margin:0"><small>Quality &amp; Support</small><h2>Practical machines for daily production</h2></div><ul class="ticks"><li><svg class="i"><use href="#ok"/></svg>Stainless steel contact parts on blenders</li><li><svg class="i"><use href="#ok"/></svg>Manual to automatic models</li><li><svg class="i"><use href="#ok"/></svg>Customized builds available</li><li><svg class="i"><use href="#ok"/></svg>Help with model selection</li></ul><a class="btn" href="#about">About Us</a></div></div></section>
+<section class="ind"><div class="w"><div class="sh"><small>Industries</small><h2 style="color:#fff">Built for many industries</h2></div><div class="ig"><div><div class="ph w0"><b><svg class="i"><use href="#img"/></svg>Pharmaceutical</b></div><h3>Pharmaceutical</h3><p>Capsule filling, blending and coding equipment.</p></div><div><div class="ph w0"><b><svg class="i"><use href="#img"/></svg>Food &amp; Beverage</b></div><h3>Food &amp; Beverage</h3><p>Liquid and paste filling, mixing and sealing.</p></div><div><div class="ph w0"><b><svg class="i"><use href="#img"/></svg>Chemical</b></div><h3>Chemical</h3><p>Blending, stirring and filtration.</p></div><div><div class="ph w0"><b><svg class="i"><use href="#img"/></svg>Cosmetics</b></div><h3>Cosmetics</h3><p>Tube filling, sealing and labelling.</p></div><div><div class="ph w0"><b><svg class="i"><use href="#img"/></svg>FMCG</b></div><h3>FMCG</h3><p>Batch, date and MRP coding.</p></div><div><div class="ph w0"><b><svg class="i"><use href="#img"/></svg>Dairy</b></div><h3>Dairy</h3><p>Bottle capping and filling.</p></div></div></div></section>
+<section class="feat"><div class="w"><div class="sh"><small>Featured</small><h2>Popular picks from our range</h2></div><div class="fg"><div class="fc"><div class="ph pp"><b><svg class="i"><use href="#img"/></svg>Double Cone Blender</b></div><h3>Double Cone Blender</h3><div class="chips"><span>SS304 / SS316</span><span>10–500 L+</span></div><a href="#product/double-cone">View details <svg class="i"><use href="#ar"/></svg></a></div><div class="fc"><div class="ph pp"><b><svg class="i"><use href="#img"/></svg>Liquid Filling Machine</b></div><h3>Liquid Filling Machine</h3><div class="chips"><span>5–1500 ml</span><span>Up to 1500 fills/hr</span></div><a href="#product/liquid-filler">View details <svg class="i"><use href="#ar"/></svg></a></div><div class="fc"><div class="ph pp"><b><svg class="i"><use href="#img"/></svg>Tube Filling Machine</b></div><h3>Tube Filling Machine</h3><div class="chips"><span>Lami &amp; aluminium</span><span>Fill, seal, code</span></div><a href="#product/tube-filler">View details <svg class="i"><use href="#ar"/></svg></a></div></div></div></section>
+<section><div class="w"><div class="sh"><small>How We Work</small><h2>From enquiry to delivery in four steps</h2></div><div class="steps"><div class="st"><h3>Share Requirement</h3><p>Tell us your product, container and output.</p></div><div class="st"><h3>Get a Recommendation</h3><p>We suggest the model that fits.</p></div><div class="st"><h3>Build &amp; Check</h3><p>Your machine is prepared to specification.</p></div><div class="st"><h3>Dispatch &amp; Support</h3><p>Delivery and help getting started.</p></div></div></div></section>
+<section style="padding-top:0"><div class="w"><div class="sh"><small>Gallery</small><h2>Our machines in focus</h2></div><div class="gal"><div class="ph pp tl"><b><svg class="i"><use href="#img"/></svg>Double cone blender</b></div><div class="ph pp "><b><svg class="i"><use href="#img"/></svg>Homogenizer</b></div><div class="ph pp "><b><svg class="i"><use href="#img"/></svg>Tube filling machine</b></div><div class="ph pp wd"><b><svg class="i"><use href="#img"/></svg>Filter press</b></div><div class="ph pp "><b><svg class="i"><use href="#img"/></svg>Batch printer</b></div><div class="ph pp "><b><svg class="i"><use href="#img"/></svg>Labelling machine</b></div></div></div></section>
+<section class="tm"><div class="w"><div class="sh"><small>Testimonials</small><h2>What our clients say</h2></div><div class="tg"><div class="tq"><div class="q">&ldquo;</div><p>Client feedback to be added.</p><div class="au"><div class="av"><svg class="i"><use href="#us"/></svg></div><div><b>Client name</b></div></div></div><div class="tq"><div class="q">&ldquo;</div><p>Client feedback to be added.</p><div class="au"><div class="av"><svg class="i"><use href="#us"/></svg></div><div><b>Client name</b></div></div></div><div class="tq"><div class="q">&ldquo;</div><p>Client feedback to be added.</p><div class="au"><div class="av"><svg class="i"><use href="#us"/></svg></div><div><b>Client name</b></div></div></div></div></div></section>
+<section><div class="w"><div class="sh"><small>Our Clients</small><h2>Who we work with</h2></div><div class="br"><div>Client logo</div><div>Client logo</div><div>Client logo</div><div>Client logo</div><div>Client logo</div><div>Client logo</div><div>Client logo</div><div>Client logo</div></div></div></section>
+<section class="faq"><div class="w"><div class="sh"><small>FAQ</small><h2>Frequently asked questions</h2></div><div class="fq"><details><summary>What kind of machines do you offer?</summary><p>Coding, printing, mixing, homogenizing, filling, sealing, filtration and labelling machines.</p></details><details><summary>Which industries use them?</summary><p>Pharmaceutical, food, chemical, cosmetics and other packaging users.</p></details><details><summary>Can a machine be customized?</summary><p>Yes. Share your requirement and we can discuss a customized machine.</p></details><details><summary>Where are you located?</summary><p>Lower Parel, Mumbai.</p></details></div></div></section>
+<section><div class="w"><div class="cta2"><div><h2>Need a machine for your line?</h2><p>Talk to our team today.</p></div><a class="btn" href="#contact">Contact Us <svg class="i"><use href="#ar"/></svg></a></div></div></section></div><div class="pg" id="products"><div class="pgh"><div class="w"><h1>Our Products</h1><p>Packaging and process machinery.</p></div></div><section><div class="w"><div class="cats" id="pcats"></div><h3 class="sec" style="margin-top:54px">All products</h3><div class="pl" id="pl"></div><p class="center" style="font-size:12px;color:var(--mut);margin-top:14px">Images are placeholders. Actual design and configuration may vary with your requirement.</p></div></section></div><div class="pg" id="dyn"></div><div class="pg" id="about"><div class="pgh"><div class="w"><h1>About Us</h1><p>Trumark Packaging Solutions LLP · Mumbai</p></div></div><section><div class="w split"><div><div class="sh" style="text-align:left;margin:0"><small>Our Story</small><h2>Making packaging machinery since 1985</h2></div><p style="color:var(--mut);margin:14px 0">Trumark offers batch printing and coding machines, double cone blenders, homogenizers, tube and liquid filling machines, filter presses, sealing and labelling equipment.</p><p style="color:var(--mut)">We work from Lower Parel, Mumbai, and supply customers in pharma, food, chemical and cosmetic manufacturing.</p></div><div class="ph pp"><b><svg class="i"><use href="#img"/></svg>Office photo</b></div></div><div class="w"><div class="vals"><div><svg class="i"><use href="#aw"/></svg><h3>Our Aim</h3><p>Give each customer a machine suited to the job.</p></div><div><svg class="i"><use href="#bk"/></svg><h3>Support</h3><p>Help with selection and operation.</p></div><div><svg class="i"><use href="#gl"/></svg><h3>Supply</h3><p>Manufacturer and exporter based in Mumbai.</p></div></div></div></section></div><div class="pg" id="contact"><div class="pgh"><div class="w"><h1>Contact Us</h1><p>Tell us your requirement.</p></div></div><section><div class="w cg"><div class="ci"><a class="cr" href="tel:+917977232678"><div class="ic"><svg class="i"><use href="#ph"/></svg></div><div><small>Mobile</small><b>+91 79772 32678</b></div></a><div class="cr"><div class="ic"><svg class="i"><use href="#ml"/></svg></div><div><small>Email</small><b>Email address to be added</b></div></div><a class="cr" href="https://wa.me/917977232678"><div class="ic"><svg class="i"><use href="#ph"/></svg></div><div><small>WhatsApp</small><b>Chat with us</b></div></a><div class="cr"><div class="ic"><svg class="i"><use href="#pin"/></svg></div><div><small>Address</small><b>Unit No. 3 (Ground Floor) &amp; 205 (2nd Floor), Shiv Shakti Industrial Premises, Sitaram Mill Compound, J R Boricha Marg, Lower Parel, Mumbai 400011</b></div></div><div class="ph map t"><b><svg class="i"><use href="#pin"/></svg>Google Map placeholder</b></div></div>
+<form onsubmit="event.preventDefault();location.href='https://wa.me/917977232678?text='+encodeURIComponent('Hi Trumark, I am '+n.value+'. Interested in '+p.value+'. '+m.value)"><h3>Send an enquiry</h3><input id="n" placeholder="Your name" required><select id="p"><option>Coding &amp; Printing</option><option>Mixing &amp; Homogenizing</option><option>Filling &amp; Sealing</option><option>Filtration &amp; Labelling</option><option>Other</option></select><textarea id="m" rows="5" placeholder="Your requirement"></textarea><button class="btn" type="submit">Send via WhatsApp <svg class="i"><use href="#ar"/></svg></button></form></div></section></div>
+</main>
+<footer><div class="w"><div><span class="logo">Tru<i>mark</i></span><p>Packaging, filling, coding and pharma machinery.</p></div><div><h4>Pages</h4><a href="#home">Home</a><a href="#products">Products</a><a href="#about">About Us</a><a href="#contact">Contact</a></div><div><h4>Products</h4><a href="#coding">Coding &amp; Printing</a><a href="#mixing">Mixing &amp; Homogenizing</a><a href="#filling">Filling &amp; Sealing</a><a href="#filtration">Filtration &amp; Labelling</a></div><div><h4>Reach us</h4><a href="tel:+917977232678">+91 79772 32678</a><p>Unit No. 3 (Ground Floor) &amp; 205 (2nd Floor), Shiv Shakti Industrial Premises, Sitaram Mill Compound, J R Boricha Marg, Lower Parel, Mumbai 400011</p></div></div><div class="cp">&copy; 2026 Trumark Packaging Solutions LLP. All rights reserved.</div></footer><a class="wa" href="https://wa.me/917977232678" aria-label="WhatsApp"><svg><use href="#wa"/></svg></a>
+<script>
+const $=id=>document.getElementById(id),CAT=[["coding", "Coding &amp; Printing", "Batch, date and MRP coding for labels, cartons and pouches.", "cog"], ["mixing", "Mixing &amp; Homogenizing", "Double cone blenders, homogenizers and industrial stirrers.", "wind"], ["filling", "Filling &amp; Sealing", "Liquid, paste, tube and capsule filling, plus cap and tube sealing.", "lay"], ["filtration", "Filtration &amp; Labelling", "Filter presses, labelling and label gumming machines.", "wr"]],PR=[["batch-printing", "coding", "Batch Printing Machine", "Automatic, semi-automatic and manual batch coding.", []], ["tube-crimp", "coding", "Tube Crimping &amp; Coding Machine", "Closes tubes and codes them in one operation.", []], ["double-cone", "mixing", "Double Cone Blender", "Homogeneous mixing of dry powders and granules.", [["Contact parts", "SS304; SS316 on request"], ["Capacity", "10 to 500 litres or more"], ["Fill level", "Two-thirds of cone volume"], ["Uses", "Pharma, food, chemical, cosmetics"]]], ["homogenizer", "mixing", "Industrial Homogenizer", "Pressure and inline homogenizers.", []], ["v-blender", "mixing", "V Blender &amp; Ribbon Blender", "Blenders for dry and semi-dry materials.", []], ["liquid-filler", "filling", "Liquid Filling Machine", "Filling of free-flowing liquids in any shape of container.", [["Filling range", "5 ml to 1500 ml (with different syringes)"], ["Speed", "300 to 1500 fills per hour"], ["Body", "MS, covered with SS sheet"]]], ["tube-filler", "filling", "Automatic Tube Filling Machine", "Fills, seals and codes laminate, plastic and aluminium tubes.", []], ["capsule-filler", "filling", "Capsule Filling Machine", "Manual and semi-automatic capsule filling.", []], ["cap-sealer", "filling", "Cap Sealing Machine", "ROPP, induction and automatic cap sealing.", []], ["filter-press", "filtration", "Filter Press", "Heavy duty and zero hold-up models.", [["Sizes", "8x6, 14x10 and 18x15"]]], ["labelling", "filtration", "Labelling Machine", "Hand operated, semi-automatic and automatic labelling.", []], ["gumming", "filtration", "Label Gumming Machine", "Applies gum to paper labels before application.", []]],AR=`<svg class="i"><use href="#ar"/></svg>`;
+const ph=t=>`<div class="ph pp"><b><svg class="i"><use href="#img"/></svg>${t}</b></div>`;
+const pc=p=>`<a class="card pc" href="#product/${p[0]}">${ph(p[2])}<div class="b"><h3>${p[2]}</h3><p>${p[3]}</p><span class="more">View details ${AR}</span></div></a>`;
+const cc=c=>`<a class="card cc" href="#${c[0]}">${ph(c[1])}<div class="b"><div class="ic"><svg class="i"><use href="#${c[3]}"/></svg></div><h3>${c[1]}</h3><p>${c[2]}</p></div></a>`;
+const hdr=(t,s)=>`<div class="pgh"><div class="w"><h1>${t}</h1><p>${s}</p></div></div>`;
+$("cats").innerHTML=$("pcats").innerHTML=CAT.map(cc).join("");$("pl").innerHTML=PR.map(pc).join("");
+function r(){
+ const [a,b]=(location.hash||"#home").slice(1).split("/"),c=CAT.find(x=>x[0]==a),p=a=="product"&&PR.find(x=>x[0]==b);
+ let e=$(a)&&$(a).classList.contains("pg")?a:"home",nk=e;
+ if(c){e="dyn";nk=a;$("dyn").innerHTML=hdr(c[1],c[2])+`<section><div class="w"><div class="pl">${PR.filter(x=>x[1]==a).map(pc).join("")}</div></div></section>`}
+ if(p){e="dyn";nk=p[1];$("dyn").innerHTML=hdr(p[2],p[3])+`<section><div class="w"><div class="dt">${ph(p[2])}<div><p>${p[3]}</p><p>Share your requirement for full specifications and a quote.</p><div class="cta"><a class="btn" href="#contact" data-enq="${p[2]}">Enquire now ${AR}</a></div></div></div>${p[4].length?`<h3 class="sec">Technical specifications</h3><div class="tw"><table class="sp kv"><tbody>${p[4].map(s=>`<tr><th>${s[0]}</th><td>${s[1]}</td></tr>`).join("")}</tbody></table></div>`:""}<h3 class="sec">Related machines</h3><div class="pl">${PR.filter(x=>x[1]==p[1]&&x!=p).slice(0,3).map(pc).join("")}</div></div></section>`}
+ document.querySelectorAll(".pg").forEach(x=>x.classList.toggle("on",x.id==e));
+ document.querySelectorAll("nav a").forEach(x=>x.classList.toggle("on",x.getAttribute("href")=="#"+nk));
+ nv.classList.remove("open");scrollTo(0,0);
+}
+document.addEventListener("click",ev=>{const a=ev.target.closest("[data-enq]");if(a)$("m").value="Enquiry about: "+a.dataset.enq.replace(/&amp;/g,"&")});
+addEventListener("hashchange",r);r();
+</script>
+</body></html>
